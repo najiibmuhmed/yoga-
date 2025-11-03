@@ -1,0 +1,91 @@
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+      font-family: "Heebo", sans-serif;
+      background-color: black;
+      color: white;
+}
+.container {
+    width: 1110px;
+    margin: 0 auto;
+}
+
+.grid-container{
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.grid-container div {
+   
+    padding: 10px;
+
+}
+.blogs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-column: 1 / span 3;
+
+}
+
+.blogs .blog img {
+    width: 100%;
+    
+}
+
+.blog-title {
+    font-weight: 500;
+    line-height: 29px;
+    font-size: 22px;
+    cursor: pointer;
+
+}
+
+.blog-title:hover {
+    color: #ffa301;
+}
+
+.blogs .blog .badge-date {
+    display: flex;
+       align-items: center;
+    gap: 15px;
+}
+.badge {
+    font-weight: 700;
+    color: #230e00;
+    line-height: 11px;
+    font-size: 11px;
+    background-color: #bb7700;
+    padding: 3px 5px;
+   display: flex;
+   justify-content: center; 
+   align-items: center;
+
+}
+.badge:hover{
+    background-color: #ffa301;
+}
+
+.date {
+    color: #767676;
+    line-height: 11px;
+    font-weight: 700;
+    font-size: 11px;
+
+}
+.ads {
+    grid-column: 4 / 5;
+    padding: 10px;
+}
+.ads .ad {
+    background: url("https://demo.tagdiv.com/newspaper_black_pro/wp-content/uploads/2019/12/custom-rec-2.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 347px;
+    width: 277px;
+    margin: auto;
+}

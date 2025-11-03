@@ -1,0 +1,48 @@
+.layout{
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+.sidebar{
+  background-color: aquamarine;
+  color: black;
+  border: 1px solid black;
+  width: 200px;
+}
+
+.sidebar h2{
+  font-weight: bolder;
+  font-size: 20px;
+  padding: 20px;
+}
+.sidebar ul{
+  list-style: none;
+  padding: 20px;
+}
+
+.sidebar ul li{
+  padding: 10px;
+}
+.sidebar ul li a{
+  text-decoration: none;
+  color: black;
+  cursor: pointer;
+}
+.sidebar ul li a:hover{
+  background-color: aqua;
+}
+
+.content{
+  flex: 1;
+  padding: 20px;
+}
+.post{
+  border: 1px solid black;
+  padding: 20px;
+}
+
+.post img{
+  width: 80%;
+  padding: 10px 0;
+}
+

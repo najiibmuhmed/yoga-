@@ -1,0 +1,107 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #ffffff;
+}
+
+.container{
+    width: 1110px;
+    margin-inline: auto;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 1.0625rem;
+}
+
+.top{
+    margin-top:4.0625rem;
+}
+
+.top-item{
+    height: 30.00rem;
+    border-radius: 1rem;
+}
+
+.top-1{
+    display: flex;
+    flex-direction: column;
+    align-items: self-start;
+    gap: 1.5rem;
+    margin-top: 4.5rem;
+}
+
+.top-1 h2{
+    font-size: 3.50rem;
+    font-weight: 500;
+}
+
+.top-1 p{
+    font-size: 1.63rem;
+    font-weight: 400;
+    color: rgba(37, 37, 37, 0.8);
+}
+
+button{
+    background-color: #252525;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 1rem;
+    color: white;
+    font-size: 1.13rem;
+    cursor: pointer;
+}
+
+.top-2{
+    background: url("muhumed12.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.top-3{
+    background: url("Image left.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 9.5rem;
+}
+
+.bottom{
+    height: 27.50rem;
+    margin-block: 4.5rem;
+}
+
+.bottom span{
+    font-size: 2.50rem;
+    color: rgba(0, 0, 0, 0.25);
+}
+
+.bottom-item div{
+    height: 100%;
+    border-radius: 1rem;
+}
+
+.bottom-1{
+    background: url("Frame 14155.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.bottom-2{
+    background: url("Frame 14156.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.bottom-3{
+    background: url("Frame 14157.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}

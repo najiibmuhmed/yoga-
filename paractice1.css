@@ -1,0 +1,27 @@
+body {
+     font-family: "Heebo", sans-serif;
+     background-color: black;
+     color: white;
+}
+.container {
+    width: 1110px;
+    margin: 0 auto;
+}
+
+.grid-container {
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(4,1fr);
+}
+
+.grid-container div {
+    background-color: #ffa401;
+    padding: 40px;
+}
+.blogs{
+    display: grid;
+    grid-template-columns:1fr 1fr ;
+    grid-column: 1 / span 3;
+    
+}
+

@@ -1,0 +1,163 @@
+*{
+    box-sizing: border-box;
+}
+
+
+
+
+body{
+       font-family: "Poppins", sans-serif;
+      background-color: black;
+}
+
+.container{
+    width: 1110px;
+    margin: 0 auto;
+}
+
+
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+
+}
+
+.grid-container div{
+    /* background-color:#ebe9e5; */
+    padding: 10px;
+}
+
+.blogs{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-column: 1 / span 3;
+    color: white;
+}
+
+    
+
+
+.blogs .blog img{
+    width: 100%;
+
+}
+
+.blogs .blog .blog-title{
+    font-weight: 500;
+    font-style: normal;
+    font-size: 22px;
+    line-height: 29px;
+    cursor: pointer;
+}
+
+.blogs .blog .blog-title:hover{
+    color: rgb(255, 163, 1);
+}
+
+
+.blogs .blog .badge-date{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.blogs .blog .badge-date .badge{
+    font-style: normal;
+    font-weight: 700;
+    line-height: 11px;
+    font-size: 11px;
+    color: #230e00;
+    background-color: #b37201;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2px 5px;
+    cursor: pointer;
+}
+
+.blogs .blog .badge-date .badge:hover{
+    background-color: #ffa301;
+}
+
+.blogs .blog .badge-date .date{
+    color: #767676;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 11px;
+    font-style: normal;
+}
+
+.ads .ad{
+    background: url("https://demo.tagdiv.com/newspaper_black_pro/wp-content/uploads/2019/12/custom-rec-2.jpg") center / cover no-repeat;
+    width: 347px;
+    height: 277px;
+}
+
+.instagram .user{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.user-info{
+    color: white;
+}
+
+.instagram  .user .profile{
+    display: flex;
+}
+
+.profile img{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+.instagram .user .profile .user-info{
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.instagram .user .profile .user-info span:nth-child(1) {
+color: #ddd;
+font-weight: 700;
+font-style: normal;
+font-size: 15px;
+line-height: 26px;
+
+}
+
+.instagram .user .profile .user-info span:nth-child(2){
+    color: #aaa;
+    font-weight: 700;
+    font-size: 12px;
+    font-weight: normal;
+    line-height: 21px;
+}
+
+.follow-btn{
+    background-color: transparent;
+    color: #888;
+    font-size: 13px;
+    line-height: 13px;
+    font-style: normal;
+    border: 1px solid #444444;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    cursor: pointer;
+}
+
+.gallery img{
+    width: 100%;
+}
+
+.gallery img:hover{
+    background-color: transparent;
+}
+

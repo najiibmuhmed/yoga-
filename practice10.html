@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="so">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tech — Template</title>
+  <!-- Fiiro gaar ah: Tani waa kaliya HTML — waxaad ku dari doontaa CSS iyo sawirrada aad rabto -->
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="site-header" role="banner">
+      <div class="brand">
+        <!-- Bedel "T" ama geli sawir logo halkan -->
+        <div class="logo">T</div>
+        <div class="brand-text">
+          <h1>Tech</h1>
+          <p>Warbixinno, falanqayn iyo wararka tiknoolajiyadda</p>
+        </div>
+      </div>
+
+      <nav class="top-nav" role="navigation" aria-label="Main navigation">
+        <a href="#">Home</a>
+        <a href="#">Gears</a>
+        <a href="#">Space</a>
+        <a href="#">Security</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+
+    <main class="content" role="main">
+      <!-- Hero / Featured article -->
+      <article class="hero-article" aria-labelledby="hero-title">
+        <figure class="hero-media">
+          <!-- Ku bedel src-ga sawirkaaga -->
+          <img src="path/to/hero-image.jpg" alt="Sawirka maqaalka weyn">
+        </figure>
+
+        <div class="hero-body">
+          <span class="kicker">FEATURED</span>
+          <h2 id="hero-title">Cinwaan weyn — maqaalka ugu weyn</h2>
+          <p class="hero-excerpt">Halkan dhig dulmar kooban oo maqaalka ah — qoraalka iyo sawirka adigu ayaad gelin doontaa.</p>
+          <p class="meta">June 21, 2025 · 6 min read</p>
+          <a class="readmore" href="#">Akhri maqaalka</a>
+        </div>
+      </article>
+
+      <!-- Liiska maqaallada -->
+      <section class="article-list" aria-label="Maqaalada">
+        <article class="article">
+          <figure class="thumb">
+            <img src="path/to/image1.jpg" alt="Maqaal sawir 1">
+          </figure>
+          <div class="article-body">
+            <h3>Watch this ultra-hypnotic supercomputer simulation of galaxies</h3>
+            <p class="meta">June 20, 2025 · Science</p>
+          </div>
+        </article>
+
+        <article class="article">
+          <figure class="thumb">
+            <img src="path/to/image2.jpg" alt="Maqaal sawir 2">
+          </figure>
+          <div class="article-body">
+            <h3>Lights that warn planes of obstacles were exposed to Open Internet</h3>
+            <p class="meta">June 18, 2025 · Security</p>
+          </div>
+        </article>
+
+        <article class="article">
+          <figure class="thumb">
+            <img src="path/to/image3.jpg" alt="Maqaal sawir 3">
+          </figure>
+          <div class="article-body">
+            <h3>Artistic uses of deepfake tech to tell alternate moon landing history</h3>
+            <p class="meta">June 16, 2025 · Culture</p>
+          </div>
+        </article>
+
+        <article class="article">
+          <figure class="thumb">
+            <img src="path/to/image4.jpg" alt="Maqaal sawir 4">
+          </figure>
+          <div class="article-body">
+            <h3>Elon says 250,000 people have already preordered Tesla's new Cybertruck</h3>
+            <p class="meta">June 15, 2025 · Business</p>
+          </div>
+        </article>
+
+        <!-- Ku dar articles intaad rabto -->
+      </section>
+    </main>
+
+    <aside class="sidebar" role="complementary" aria-label="Sidebar">
+      <!-- Raadi -->
+      <div class="widget search" role="search">
+        <form action="#" method="get">
+          <label for="q" class="visually-hidden">Raadi maqaal</label>
+          <input id="q" name="q" type="search" placeholder="Raadi maqaal..." />
+          <button type="submit">Go</button>
+        </form>
+      </div>
+
+      <!-- Latest articles (sidebar) -->
+      <div class="widget latest" aria-labelledby="latest-title">
+        <h3 id="latest-title">Latest articles</h3>
+        <ul class="latest-list">
+          <li class="latest-item">
+            <a href="#">
+              <img src="path/to/thumb1.jpg" alt="thumb 1" />
+              <span>New design trends to watch this year</span>
+            </a>
+          </li>
+          <li class="latest-item">
+            <a href="#">
+              <img src="path/to/thumb2.jpg" alt="thumb 2" />
+              <span>How AI is changing small businesses</span>
+            </a>
+          </li>
+          <li class="latest-item">
+            <a href="#">
+              <img src="path/to/thumb3.jpg" alt="thumb 3" />
+              <span>Understanding privacy in 2025</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Subscribe -->
+      <div class="widget subscribe" aria-labelledby="subscribe-title">
+        <h3 id="subscribe-title">Subscribe</h3>
+        <p class="meta">Ku hel wararka cusub barta email-kaaga.</p>
+        <form action="#" method="post">
+          <label for="email" class="visually-hidden">Email</label>
+          <input id="email" name="email" type="email" placeholder="Email-kaaga" />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </aside>
+
+    <footer class="site-footer" role="contentinfo">
+      <p>© 2025 Tech — Dhamaan xuquuqaha way xafidan yihiin.</p>
+    </footer>
+  </div>
+</body>
+</html>
